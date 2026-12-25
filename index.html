@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#17243d">
+<title>Guerra de Talleres | Página Oficial</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f5fa;
+  color: #202b40;
+}
+
+header {
+  background: #17243d;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: 900;
+}
+
+.logo span {
+  color: #ffca55;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 12px;
+  font-size: 13px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #253e68, #6049a6);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.hero small {
+  color: #ffdb7c;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 9vw, 55px);
+  margin: 20px 0;
+  font-weight: 900;
+}
+
+.hero h1 span {
+  color: #ffca55;
+}
+
+.hero p {
+  max-width: 500px;
+  margin: auto;
+  line-height: 1.6;
+  color: #e5e8ff;
+}
+
+.button {
+  display: inline-block;
+  background: #ffca55;
+  color: #17243d;
+  padding: 15px 25px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 900;
+  margin-top: 25px;
+}
+
+section {
+  padding: 45px 20px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #68758b;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.specializations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: white;
+  padding: 25px 18px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 5px 18px #17243d12;
+  border-bottom: 5px solid;
+}
+
+.card .emoji {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #68758b;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.electro { border-color: #e9a62e; }
+.quimica { border-color: #35b98a; }
+.mmo { border-color: #588be8; }
+
+.download {
+  background: #e7edfb;
+  text-align: center;
+  border-radius: 20px;
+  padding: 35px 20px;
+}
+
+.download p {
+  color: #68758b;
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+.download .button {
+  background: #263e68;
+  color: white;
+}
+
+.news {
+  background: white;
+  border-radius: 15px;
+  padding: 22px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+footer {
+  background: #17243d;
+  color: #cbd4e6;
+  text-align: center;
+  padding: 28px 15px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+footer strong {
+  color: #ffca55;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">⚙️ GUERRA <span>DE TALLERES</span></div>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#especialidades">Especialidades</a>
+    <a href="#descarga">Descarga</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero" id="inicio">
+  <small>🏫 PÁGINA OFICIAL DEL VIDEOJUEGO</small>
+  <h1>GUERRA <span>DE</span><br>TALLERES</h1>
+  <p>
+    Tres especializaciones, una escuela y una rivalidad.
+    ¿Qué taller demostrará ser el mejor?
+  </p>
+  <a href="#especialidades" class="button">CONOCER EL JUEGO ⚡</a>
+</div>
+
+<section id="especialidades">
+  <h2 class="section-title">⚔️ LAS TRES ESPECIALIZACIONES</h2>
+  <p class="subtitle">
+    Cada especialización tiene su identidad.
+    ¿De qué lado estás?
+  </p>
+
+  <div class="specializations">
+
+    <div class="card electro">
+      <div class="emoji">⚡</div>
+      <h3>Electromecánica</h3>
+      <p>
+        Tecnología, electricidad y mecánica.
+        ¡La potencia está de su lado!
+      </p>
+    </div>
+
+    <div class="card quimica">
+      <div class="emoji">🧪</div>
+      <h3>Química</h3>
+      <p>
+        Ciencia, experimentación y conocimiento.
+        ¡La inteligencia es su arma!
+      </p>
+    </div>
+
+    <div class="card mmo">
+      <div class="emoji">🏗️</div>
+      <h3>Maestro Mayor de Obras</h3>
+      <p>
+        Construcción, diseño y planificación.
+        ¡Su territorio es la arquitectura!
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="descarga">
+  <div class="download">
+    <h2>📱 ¡JUGÁ GUERRA DE TALLERES!</h2>
+    <p>
+      Próximamente podrás descargar el juego
+      directamente para tu dispositivo Android.
+    </p>
+    <a href="#descarga" class="button">
+      DESCARGA PRÓXIMAMENTE
+    </a>
+    <p><small>Android · Archivo APK</small></p>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">📢 NOVEDADES</h2>
+  <div class="news">
+    <h3>¡Bienvenidos a la página oficial!</h3>
+    <p>
+      Este es el espacio oficial de Guerra de Talleres.
+      Aquí encontrarás información sobre el juego,
+      sus actualizaciones y futuras descargas.
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <strong>GUERRA DE TALLERES</strong><br>
+  Página oficial del videojuego.<br>
+  Desarrollado de forma independiente.<br>
+  © 2026
+</footer>
+
+</body>
+</html>
